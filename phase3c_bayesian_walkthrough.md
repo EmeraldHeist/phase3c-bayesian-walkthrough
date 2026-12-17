@@ -58,7 +58,7 @@ One row represents one observed bortezomib × KEGG proteasome pathway response f
 | case_mean / case_sd | Derived within-case summary fields retained for provenance. |
 | z_response | Derived standardized response; not the response used in the V2/V3/V4 formulas. |
 
-Data dictionary for the saved pilot input. {.caption-top .table .table-sm .table-striped .small}
+Data dictionary for the saved pilot input.
 
 ### Actual hierarchy
 
@@ -68,7 +68,7 @@ flowchart TD
   B --> C[9 tissue / cancer-type groups]
   A --> D[Dose level]
   A --> E[Exposure time]
-  A --> F[Observed KEGG proteasome score<br/>log2 fold-change]
+  A --> F[Observed KEGG proteasome score, log2 fold-change]
   C --> G[Some groups are sparse]
   B --> H[Repeated rows within a line]
 ```
@@ -331,7 +331,7 @@ ggplot(v4, aes(x = reorder(model_label, max_rhat), y = max_rhat, fill = model_la
 | M1-H | 1.0098 | 396.7 | 709.1 | 0 | 0 |
 | M2 | 1.0159 | 318.7 | 779.4 | 0 | 0 |
 
-Saved V4 short-run diagnostic comparison. The table reports sampler diagnostics, not held-out predictive performance or biological effect size. {.caption-top .table .table-sm .table-striped .small}
+Saved V4 short-run diagnostic comparison. The table reports sampler diagnostics, not held-out predictive performance or biological effect size.
 
 ## 7. What the project currently supports
 
