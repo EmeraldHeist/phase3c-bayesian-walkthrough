@@ -6,7 +6,7 @@ This directory contains a meeting-ready Quarto walkthrough of the saved Phase 3C
 
 **Full walkthrough (rendered page): https://emeraldheist.github.io/phase3c-bayesian-walkthrough/**
 
-GitHub shows `.html` files as source code, so use the link above to read the rendered page. The figures from it are below.
+GitHub shows `.html` files as source code, so use the link above to read the rendered page. A Markdown copy that GitHub displays directly is in [`phase3c_bayesian_walkthrough.md`](phase3c_bayesian_walkthrough.md). The figures from it are below.
 
 ## Figures
 
@@ -34,6 +34,7 @@ GitHub shows `.html` files as source code, so use the link above to read the ren
 
 - `phase3c_bayesian_walkthrough.qmd`: source document.
 - `phase3c_bayesian_walkthrough.html`: rendered self-contained meeting copy (open it through the link above, not on the GitHub file page).
+- `phase3c_bayesian_walkthrough.md`: Markdown copy of the walkthrough that GitHub renders directly (converted from the rendered page; code is collapsed).
 - `figures/`: the five figures as PNG files, extracted from the rendered page.
 
 ## Render
